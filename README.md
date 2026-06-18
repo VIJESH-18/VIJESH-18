@@ -8,7 +8,7 @@
 
 ---
 
-## 🔭 About Me
+##  About Me
 
 - 💻 Currently working on **AI and Web Development** projects.
 - 🌱 Deepening my knowledge in **Python, Machine Learning, Deep Learning, and Generative AI**.
@@ -31,7 +31,7 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 *   **Visual Voice:** An AI-powered sign language translation system built using NLP and Computer Vision.
 *   **Customer Support System using RAG:** An intelligent chatbot platform for businesses leveraging Retrieval-Augmented Generation.
@@ -40,12 +40,11 @@
 
 ## 📜 Certifications
 
-*   🏅 Azure AI Engineer
-*   🏅 Generative AI Expert
-*   🏅 Machine Learning & Deep Learning
-*   🏅 Gemini Certified Student
-*   🏅 Claude 101
-*   🏅 NPTEL Soft Skills
+*    Azure AI Engineer
+*    Generative AI Expert
+*    Machine Learning & Deep Learning
+*    Gemini Certified Student
+*    NPTEL Soft Skills
 
 ---
 
